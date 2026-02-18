@@ -1,6 +1,6 @@
 # 🥋 Taekwondo Scouting & Strategy Engine
 
-Bu proje, Taekwondo müsabakalarında rakip analizini dijitalleştirmek ve veri odaklı stratejiler üretmek amacıyla geliştirilmiş bir **Java Backend** çekirdeğidir.
+Bu proje, Taekwondo müsabakalarında rakip analizini dijitalleştirmek ve veri odaklı stratejiler üretmek amacıyla geliştirilmiş bir **Java Backend**  uygulamasıdır.
 
 ## ✨ Özellikler
 - **Rakip Profilleme:** Rakip dövüş stillerini ve fiziksel verilerini kaydeder.
